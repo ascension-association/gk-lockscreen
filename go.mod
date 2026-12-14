@@ -1,6 +1,6 @@
 module github.com/ascension-association/gk-lockscreen
 
-go 1.24.0
+go 1.27.5
 
 require (
 	github.com/NeowayLabs/drm v0.0.0-20190824133025-4939fc0ad345
